@@ -98,6 +98,10 @@ try {
             <label>Precio Unitario Venta (Bs.):</label>
             <input type="number" name="precio_unitario" step="0.01" min="0" value="<?php echo $producto['precio_unitario']; ?>" required>
         </div>
+        <div class="form-group">
+            <label>Alerta de Stock Mínimo (Unidades):</label>
+            <input type="number" name="stock_minimo" min="0" step="1" value="<?php echo $producto['stock_minimo']; ?>" required>
+        </div>
 
         <button type="submit" class="btn-actualizar">Guardar Cambios</button>
         <a href="productos.php" class="cancelar">Cancelar y regresar</a>

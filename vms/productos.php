@@ -111,6 +111,16 @@ try {
                 <input type="number" id="precio" name="precio_unitario" step="0.01" min="0" required placeholder="0.00">
             </div>
 
+            <div class="form-group">
+                <label>Stock Inicial de Apertura:</label>
+                <input type="number" name="stock_actual" min="0" value="0" required>
+            </div>
+
+            <div class="form-group">
+                <label>Alerta de Stock Mínimo (Límite):</label>
+                <input type="number" name="stock_minimo" min="0" value="10" required>
+            </div>
+
             <button type="submit" class="btn-guardar">Guardar Producto</button>
         </form>
     </div>
