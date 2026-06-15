@@ -12,6 +12,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $user_input = trim($_POST['usuario']);
     $pass_input = trim($_POST['password']);
 
+
     // Si alguno de los campos viaja vacío de forma maliciosa o por error
     if (empty($user_input) || empty($pass_input)) {
         $_SESSION['error_login'] = "Por favor, llene todos los campos.";
